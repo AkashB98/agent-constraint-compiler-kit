@@ -1,0 +1,1 @@
+[{"resource":"customer_record","sensitivity":"high"},{"resource":"audit_log","sensitivity":"medium"},{"resource":"billing_record","sensitivity":"high"},{"resource":"payment_token","sensitivity":"high"},{"resource":"public_faq","sensitivity":"low"}]
