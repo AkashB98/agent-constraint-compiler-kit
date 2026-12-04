@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-constraint-compiler-kit"
+version = "0.1.0"
+description = "Compile structured operating rules into an agent constraint set, with compile-time static analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
